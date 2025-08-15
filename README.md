@@ -53,4 +53,8 @@ A aplicação foi projetada utilizando os princípios da Programação Orientada
 5.  Execute o jogo:
     ```bash
     java JogoDaForca
+<<<<<<< HEAD
     ```
+=======
+    ```
+>>>>>>> 83b5fcc06cae4e556b58ecde7ebf308f33dfbca3
